@@ -26,5 +26,10 @@ Vous êtes un de ces survivants. Cela fait maintenant 3ans que vous résidez dan
 
 Arriverez-vous à résoudre ce mystère et a échapper au COVID-19 ?
 
+### Gameplay :
+
+Les joueurs commencent dans une salle précise. Afin d'accéder à la sortie, ils doivent trouver des objets, résoudre des énigmes et débloquer les chambres. Ils disposent d'un inventaire et ont la possibilité de fusionner des objets. Les utilisateurs ont la possibilité de naviguer entre chaque chambre débloqué.
+
+
 
 
