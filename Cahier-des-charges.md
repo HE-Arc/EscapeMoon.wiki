@@ -3,12 +3,28 @@
 Grégoire Rebstein, Rajinth Ravindranathan, Yohann Loison
 ## Objectifs principaux :
 * Réaliser une application web en utilisant le framework Laravel.
-* Navigation sur plusieurs chambres
-* Trouver des objets et ajouter à l'inventaire
-* Possibilité de login pour sauvegarder la partie.
-
+* Page de login
+* Page d'accueil
+* Page de register 
+* 3 chambres 
 ## Objectifs secondaires :
+* Ajout de plus chambres
+* Classement selon le temps 
+* Calcul du temps
 
 ## Description :
+
+### Histoire :
+
+En  l'an 3077, la COVID-19 a décimé la terre. Les derniers survivants ont décidé d'établir des colonies sur la lune afin d'échapper au fléau qui a amené l'humanité au bord de l'extinction.
+
+
+
+Vous êtes un de ces survivants. Cela fait maintenant 3ans que vous résidez dans la colonie LARAVEL-3. Malheureusement, cette dernière se retrouve par un moyen inconnu, infecté par le COVID-19 et vous devez impérativement y échapper.
+
+
+
+Arriverez-vous à résoudre ce mystère et a échapper au COVID-19 ?
+
 
 
