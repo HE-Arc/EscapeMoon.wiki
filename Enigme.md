@@ -1,5 +1,5 @@
 
 ## Description et solution de l'énigme
-### Attention: Ne lisez pas avoir d'avoir joué au jeu!
+### Attention: Ne lisez pas avant d'avoir joué au jeu!
 
 Vous commencez dans une station spéciale pour vous enfuir de la lune avec la fusée. Tout d'abord prenez la lampe torche dans l'armoire ainsi que la radio. Ensuite, utilisez le tournevis sur la table pour récupérer les piles de la radio et mettez les dans la lampe torche. Après ceci, ouvrez la porte grâce à la clé qui se trouve sous le paillasson. Comme la deuxième pièce est dans le noir, cherchez l'interrupteur de la lumière pour y voir plus clair. Ensuite, trouvez la clé dans la bibliothèque. Celle-ci est un peu bizarre et n'ouvre rien mais sa forme indique un code à quatre chiffres qui permet de déverrouiller l'ordinateur de la salle n°1. Prenez ensuite le chiffon sur la table de la pièce n°1 et dépoussiérez l'affiche de la salle n°2 pour trouvé des indices sur le paramétrage de l'ordinateur. Allez maintenant paramétrer l'ordinateur et une trappe devrait s'ouvrir menant vers la fusée. Pour décoller, suivez les instructions du livre de la pièce n°2. La fusée décolle et vous vous échappez. 
