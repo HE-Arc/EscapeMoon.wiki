@@ -1,35 +1,30 @@
 # Cahier des charges
-## Groupe :
+## Groupe 
 Grégoire Rebstein, Rajinth Ravindranathan, Yohann Loison
-## Objectifs principaux :
-* Réaliser une application web en utilisant le framework Laravel.
-* Page de login
-* Page d'accueil
-* Page de register 
-* 3 chambres 
-## Objectifs secondaires :
-* Ajout de plus chambres
-* Classement selon le temps 
-* Calcul du temps
 
-## Description :
+## Objectifs
+* Réaliser une application web en utilisant le framework Laravel. 
+* L'application web doit contenir un système de compte avec register et login.
 
-### Histoire :
+## Calendrier
+09.10.20 : Début du projet: Cahier des charges
 
-En  l'an 3077, la COVID-19 a décimé la terre. Les derniers survivants ont décidé d'établir des colonies sur la lune afin d'échapper au fléau qui a amené l'humanité au bord de l'extinction.
+14.12.20 : Fin du projet : Application, présentation.
 
+## Description
+### Général 
+Nous avons décidé de faire un jeu d'escape room qui se déroule sur la lune. Le jeu offre la possibilité de jouer sans être connecté à un compte mais le joueur ne sera pas ajouté aux le tableaux des scores.
 
+### Histoire
+En  l'an 3077, le COVID-19 a décimé tous les habitants la terre. Les derniers survivants ont décidé d'établir des colonies sur la lune afin d'échapper au fléau qui a amené l'humanité au bord de l'extinction.
 
-Vous êtes un de ces survivants. Cela fait maintenant 3ans que vous résidez dans la colonie LARAVEL-3. Malheureusement, cette dernière se retrouve par un moyen inconnu, infecté par le COVID-19 et vous devez impérativement y échapper.
-
-
+Vous êtes un de ces survivants. Cela fait maintenant 3ans que vous résidez dans la colonie LARAVEL-3. Malheureusement, cette dernière se retrouve pour une raison inconnue, infectée par le COVID-19 et vous devez impérativement y échapper.
 
 Arriverez-vous à résoudre ce mystère et a échapper au COVID-19 ?
 
-### Gameplay :
+### Gameplay
+L'environnement est présenté au joueur avec une image qui se trouve au centre de l'application. Le joueur commence dans une salle précise et doit chercher différents objets en cliquant sur cette image. Une fois qu'il trouve un objet, celui-ci apparait dans l'inventaire en dessous de l'image d'environnement. Le joueur peut ensuite combiner les objets pour débloquer de nouvelles pièces et résoudre l'énigme.
 
-Les joueurs commencent dans une salle précise. Afin d'accéder à la sortie, ils doivent trouver des objets, résoudre des énigmes et débloquer les chambres. Ils disposent d'un inventaire et ont la possibilité de fusionner des objets. Les utilisateurs ont la possibilité de naviguer entre chaque chambre débloqué.
-
-
+A la fin de la partie, le score du joueur est calculé en fonction du temps écoulé et des erreurs commises.
 
 
